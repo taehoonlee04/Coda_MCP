@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "Coda Server": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "fastmcp",
+        "fastmcp",
+        "run",
+        "C:\\Users\\taeho\\Documents\\local_code\\mcp-server-coda\\src\\coda_mcp_server.py"
+      ]
+    }
+  }
+}
